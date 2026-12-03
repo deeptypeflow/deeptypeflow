@@ -46,7 +46,7 @@ Developers whose work I deeply admire and recommend checking out:
   Моя работа (совместно с AstreelX), размещена на его профиле. Исправлена синхронизация в iTunes.
 * 💻 [**Мой Хакинтош конфиг для H310M**](https://github.com/deeptypeflow/h310m-hackintosh)\
   Моя личная конфигурация OpenCore для стабильной работы macOS.
-  * 📱 [**a6barking**](https://github.com/deeptypeflow/a6barking)\
+* 📱 [**a6barking**](https://github.com/deeptypeflow/a6barking)\
   Моя модификация a6meowing. Перекомпилирован в Termux под arm64 для использования в собственной программе (будет добавлена после релиза).
 * 💥 [**primepwn (форк)**](https://github.com/deeptypeflow/primepwn)\
   Реализация эксплойтов steaks4uce, limera1n и SHAtter на C. Перекомпилирован в Termux под arm64 для использования в собственной программе (будет добавлена после релиза).

@@ -21,7 +21,7 @@
   Implementation of steaks4uce, limera1n, and SHAtter exploits in C. Recompiled in Termux for arm64 for use in my own program (to be added after release).
 * 🔧 [**gaster (fork)**](https://github.com/deeptypeflow/gaster)\
   Checkm8 experiment to understand AP/SEP internals. Recompiled in Termux for arm64 for use in my own program (to be added after release).
-* 🍎 **to be released**
+* 🍎 **to be released**\
   That's a secret for now. It's gonna be a bomb trust me.
 
 ### 🌟 Developers I Highly Respect
@@ -52,7 +52,7 @@ Developers whose work I deeply admire and recommend checking out:
   Реализация эксплойтов steaks4uce, limera1n и SHAtter на C. Перекомпилирован в Termux под arm64 для использования в собственной программе (будет добавлена после релиза).
 * 🔧 [**gaster (форк)**](https://github.com/deeptypeflow/gaster)\
   Эксперимент checkm8 для понимания внутреннего устройства AP/SEP. Перекомпилирован в Termux под arm64 для использования в собственной программе (будет добавлена после релиза).
-* 🍎 **Скоро выйдет**
+* 🍎 **Скоро выйдет**\
   Пока что секретик. Но это будет просто бомба базарю.
 
 ### 🌟 Уважаемые разработчики
